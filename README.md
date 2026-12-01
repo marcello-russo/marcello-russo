@@ -30,7 +30,7 @@ Paper trading live; the public launch has not been announced.
 **Private, described on request.** The Unified LLM Gateway in Rust: one OpenAI-compatible endpoint
 with per-app keys, fair-share scheduling, a spend ledger and no silent fallback. MAGIS: a
 multi-tenant IoT platform on a maintained Magistrala fork, with OPC-UA, Modbus and S7 collectors.
-Aitinera: an MCP travel agent over 30+ supplier APIs. SENTINELLA: a driver-safety platform funded by PNRR through Cyber 4.0, with glucose and CAN-bus models running on the edge. Registered in the Albo dei Consulenti Tecnici del Tribunale di Napoli. Technical
+Aitinera: an MCP travel agent over 30+ supplier APIs. SENTINELLA: a driver-safety platform funded by PNRR through Cyber 4.0 ([project page](https://www.cyber40.it/en/sentinella-predictive-safety-platform-for-heavy-duty-vehicle-operators)), with glucose and CAN-bus models running on the edge. Registered in the Albo dei Consulenti Tecnici del Tribunale di Napoli. Technical
 consultant to the court's expert at the Tribunale Militare di Napoli (2026): authenticated four
 phone recordings with chain of custody and hash matching against the opposing expert's Cellebrite
 extraction.
