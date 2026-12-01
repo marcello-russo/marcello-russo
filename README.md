@@ -8,8 +8,12 @@ Currently AI/ML engineer at Netcaring. I built the agentic DevOps and LLM routin
 agent that carries a ticket to a merged pull request, the skills the team installs to use it, and the
 release pipeline that runs each project's tests before the image is built. Part of that work was on
 site at Leonardo, deploying production automation systems with the plant's operators and its
-production manager. Before that I co-founded a software studio and built its client applications:
-forensic audio analysis on GCP, and a navigation app for the Municipality of Argelato.
+production manager. Before that I co-founded a software studio and built its client applications,
+including a navigation app for the Municipality of Argelato.
+
+**Forenscribe** (since 2022) is a local-first forensic transcription product: a Tauri desktop shell,
+local speech recognition and diarization, DOCX/SRT export. The audio stays on the transcriber's
+machine.
 
 ## Selected work
 
