@@ -21,7 +21,7 @@ machine.
 |---|---|---|
 | **OrchID OSR** | Master's thesis. Open-set recognition across six *Ophrys* species with a seventh held out: 2,192 training images, six architectures, one 4 GB GPU. | [code](https://github.com/marcello-russo/orchid-osr) · [demo](https://osr.marrusso.dev) |
 | **OntoSkills** | A compiler from natural language to OWL/SHACL ontologies, with a Rust runtime that serves them over MCP. | [code](https://github.com/mareasw/ontoskills) · [site](https://ontoskills.sh) |
-| **KladML** | Training and experiment tracking for small teams: PyTorch through Accelerate, config as code, MLflow. Experimental; unmaintained since February 2026. | [code](https://github.com/kladml/kladml) · [docs](https://docs.klad.ml) |
+| **KladML** | Training and experiment tracking for small teams: PyTorch through Accelerate, config as code, MLflow. Experimental; unmaintained since February 2026, archived on PyPI. | [code](https://github.com/marcello-russo/kladml) · [docs](https://docs.kladml.marrusso.dev) |
 
 **In progress.** [ydontu.trade](https://ydontu.trade): a non-custodial trading platform with an
 investment book of record, positions reconciled against the exchange, keys scoped to trading only.
