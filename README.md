@@ -11,7 +11,7 @@ site at Leonardo, deploying production automation systems with the plant's opera
 production manager. Before that I co-founded a software studio and built its client applications,
 including a navigation app for the Municipality of Argelato.
 
-**Forenscribe** (since 2022) is a local-first forensic transcription product: speaker-attributed,
+**Forenscribe** (2026) is a local-first forensic transcription product: speaker-attributed,
 timecoded transcripts and DOCX/SRT export, with audio and models staying on the transcriber's
 machine. It is in use by transcribers working with the Court and the Public Prosecutor's Office of
 Naples. [Product site](https://forenscribe.com/)
@@ -22,7 +22,7 @@ Naples. [Product site](https://forenscribe.com/)
 |---|---|---|
 | **Local Inference Lab** | A 30B-parameter MoE model and a tool-calling coding agent CPU-only on a laptop with a Quadro T2000 4 GB: partial GPU offload tested and rejected, public scripts, CSV and raw logs. | [code](https://github.com/marcello-russo/llm-local-benchmarks) |
 | **OntoSkills** | A compiler from natural language skills and documents to OWL 2/SHACL and a claim graph, with a Rust MCP runtime. | [code](https://github.com/mareasw/ontoskills) · [site](https://ontoskills.sh) · [benchmark](https://ontoskills.sh/benchmark/) |
-| **OrchID OSR** | Master's thesis. Open-set recognition across six *Ophrys* species with a seventh held out: 2,192 training images, six architectures, one 4 GB GPU. | [code](https://github.com/marcello-russo/orchid-osr) · [demo](https://osr.marrusso.dev) |
+| **OrchID OSR** | Master's thesis. Open-set recognition across six *Ophrys* species with one held out: 2,192 training images, six architectures, one 4 GB GPU. | [code](https://github.com/marcello-russo/orchid-osr) · [demo](https://osr.marrusso.dev) |
 | **KladML** | Training and experiment tracking for small teams: PyTorch through Accelerate, config as code, MLflow. Experimental; unmaintained since February 2026, archived on PyPI. | [code](https://github.com/marcello-russo/kladml) · [docs](https://docs.kladml.marrusso.dev) |
 
 **In progress.** [ydontu.trade](https://ydontu.trade): a non-custodial trading platform with an
